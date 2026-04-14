@@ -1,0 +1,51 @@
+[
+  {
+    "product": "Website for booking bus",
+    "script": "Ready to ride? Welcome to BusBooker, your easy, reliable website for booking buses. Compare routes, seats, and prices in seconds. Pick your trip, secure your seat, and hit the road with confidence. BusBooker\u2014one click, endless journeys.",
+    "voice_file": "voice/voice_20260414_130715_7b4cd6.mp3",
+    "final_file": "final/final_20260414_130715_48a554.mp3",
+    "timestamp": "2026-04-14T13:07:19.419472"
+  },
+  {
+    "product": "ads for grocery shop",
+    "script": "Hey shopper! Welcome to FreshFields Grocery, your neighborhood shortcut to fresh produce, bakery delights, and everyday essentials. Amazing weekly deals, easy online ordering, and friendly service. Visit today and taste the savings. FreshFields Grocery\u2014where fresh meets fast.",
+    "voice_file": "voice/voice_20260414_145238_dbe2f2.mp3",
+    "final_file": "final/final_20260414_145238_16ba76.mp3",
+    "timestamp": "2026-04-14T14:52:43.611734"
+  },
+  {
+    "product": "add for shoe shop",
+    "script": "Step into Sunrise Shoes, where comfort meets style. From sport to street, we\u2019ve got your perfect fit. Spring sale: buy one, get one 50% off on select styles. Visit SunriseShoes.com or stop by today\u2014your feet will thank you.",
+    "voice_file": "voice/voice_20260414_145529_c19463.mp3",
+    "final_file": "final/final_20260414_145529_233433.mp3",
+    "timestamp": "2026-04-14T14:55:32.507059"
+  },
+  {
+    "product": "ads for sports accessory shop",
+    "script": "VO: Gear up for greatness at PeakEdge Sports. From cushioned grips to ultralight helmets, our accessories boost performance and comfort. Visit PeakEdgeSports.com or stop by today. PeakEdge Sports: fuel your game.",
+    "voice_file": "voice/voice_20260414_160538_642797.mp3",
+    "final_file": "final/final_20260414_160538_5f7c5e.mp3",
+    "timestamp": "2026-04-14T16:05:45.244391"
+  },
+  {
+    "product": "ads for sports accessory shop name \"Daba ke khelo\"  sell in cricket bats,football and many others sports kits ",
+    "script": "Step up your game with Daba ke khelo. From cricket bats to football gear and every kit in between, we\u2019ve got you covered. Quality, style, and performance\u2014every purchase fuels your next victory. Visit Daba ke khelo today and play louder.",
+    "voice_file": "voice/voice_20260414_160847_0ea554.mp3",
+    "final_file": "final/final_20260414_160847_9cace6.mp3",
+    "timestamp": "2026-04-14T16:08:52.108197"
+  },
+  {
+    "product": "ads for sports accessory shop name \"khel ke dabao\" sell in cricket bats,football and many others sports kits",
+    "script": "Step up your game with Khel ke Dabao, your go-to sports-kit shop. From cricket bats to footballs, and gear for every sport. Quality gear, great prices, ready for play. Visit us or shop online. Khel ke Dabao: unleash your performance.",
+    "voice_file": "voice/voice_20260414_164626_0d7be8.mp3",
+    "final_file": "final/final_20260414_164626_4920d2.mp3",
+    "timestamp": "2026-04-14T16:46:31.285681"
+  },
+  {
+    "product": "ads for sports accessory shop name \"decatlon\" sell in cricket bats,football and many others sports kits",
+    "script": "Discover decatlon, your ultimate sports shop. From cricket bats to football kits and gear for every sport, we\u2019ve got you covered. Quality, value, and expert help. Every purchase powers your game. Visit decatlon today and play brighter, stronger, longer.",
+    "voice_file": "voice/voice_20260414_165352_bfa3b6.mp3",
+    "final_file": "final/final_20260414_165352_2548b8.mp3",
+    "timestamp": "2026-04-14T16:53:56.516323"
+  }
+]

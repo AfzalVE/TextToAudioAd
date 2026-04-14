@@ -1,0 +1,64 @@
+# =========================
+# 🐍 Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# =========================
+# 📦 Node / Frontend
+# =========================
+node_modules/
+backend/
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# ⚙️ IDE / OS
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# =========================
+# 🎧 Project Specific
+# =========================
+
+# Generated audio files
+outputs/final/*
+outputs/voice/*
+outputs/music/*
+
+# Keep history if needed (optional)
+# outputs/history.json
+
+# FFmpeg binaries (optional - large files)
+ffmpeg/
+
+# Notebooks outputs
+*.ipynb_checkpoints/
+
+# =========================
+# 🧪 Misc
+# =========================
+*.log
+*.tmp
+*.cache
